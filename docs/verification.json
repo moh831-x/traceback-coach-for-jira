@@ -12,6 +12,7 @@
   "productionBundleContainsPreviewFixtureMarkers": false,
   "backendBundle": {"tool": "Forge bundler webpack configuration", "errors": 0, "warnings": 0, "exportedHandlerType": "function", "requiresAccount": false},
   "forgeRegistration": "pending CLI authentication",
+  "forgeAuthentication": "Supplied credential was rejected; protected local login helper prepared.",
   "forgeLint": "blocked until real app registration adds an application ID",
   "forgeDeployment": "not attempted",
   "liveJiraVerification": "not performed",

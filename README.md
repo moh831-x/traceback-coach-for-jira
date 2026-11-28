@@ -37,6 +37,8 @@ Create a Forge-scoped Atlassian API token in your account and enter it only at t
 npm run forge -- login --email hossain6944@gmail.com
 ```
 
+For a local helper that also works when Forge detects a non-interactive environment, open `scripts/Forge Login.command` in Finder. It opens a hidden token prompt, passes the credential to the CLI over stdin, and leaves the result visible. The token is never put in command arguments or source files. Forge saves successful credentials in its protected local credential store.
+
 Then register, deploy, and install on a dedicated demo development site:
 
 ```sh
