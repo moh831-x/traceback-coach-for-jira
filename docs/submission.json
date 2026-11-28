@@ -2,6 +2,7 @@
   "status": "local-built-awaiting-forge-sign-in",
   "event": "Codegeist 2026",
   "eventUrl": "https://codegeist2026.devpost.com/",
+  "repositoryUrl": "https://github.com/moh831-x/traceback-coach-for-jira",
   "name": "Traceback Coach for Jira",
   "tagline": "Turn a stack trace into a grounded Jira investigation and diagnostic handoff.",
   "category": "Apps for Software Teams",

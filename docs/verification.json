@@ -1,5 +1,6 @@
 {
   "date": "2026-11-28",
+  "publicRepository": "https://github.com/moh831-x/traceback-coach-for-jira",
   "localBuild": "passed",
   "automatedTests": {"passed": 12, "failed": 0, "networkCalls": 0},
   "browserVerification": {
