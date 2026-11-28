@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-28",
+  "localBuild": "passed",
+  "automatedTests": {"passed": 12, "failed": 0, "networkCalls": 0},
+  "browserVerification": {
+    "browser": "Safari",
+    "url": "http://127.0.0.1:4173/",
+    "data": "synthetic local fixtures",
+    "passed": ["Issue context and traceback source render", "Python traceback analysis and source-frame evidence", "Related issue stack-match and text-overlap distinction", "Explicit Jira blocker context", "Unchecked verification checklist", "Exact diagnostic note preview", "Simulated posting completion explicitly states no Jira comment was created"]
+  },
+  "productionBundleContainsPreviewFixtureMarkers": false,
+  "forgeRegistration": "pending CLI authentication",
+  "forgeLint": "blocked until real app registration adds an application ID",
+  "forgeDeployment": "not attempted",
+  "liveJiraVerification": "not performed",
+  "judgeInstallationLink": null,
+  "publicYoutubeDemo": null,
+  "devpostSubmission": "not submitted"
+}

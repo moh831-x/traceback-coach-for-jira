@@ -1,0 +1,24 @@
+modules:
+  jira:issuePanel:
+    - key: traceback-coach-panel
+      resource: coach-ui
+      resolver:
+        function: coach-resolver
+      title: Traceback Coach
+      icon: resource:coach-ui;icon.svg
+      viewportSize: large
+  function:
+    - key: coach-resolver
+      handler: index.handler
+resources:
+  - key: coach-ui
+    path: static/dist
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+app:
+  runtime:
+    name: nodejs24.x
+    memoryMB: 256
+    architecture: arm64

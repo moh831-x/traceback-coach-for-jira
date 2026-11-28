@@ -1,0 +1,19 @@
+{
+  "status": "local-built-awaiting-forge-sign-in",
+  "event": "Codegeist 2026",
+  "eventUrl": "https://codegeist2026.devpost.com/",
+  "name": "Traceback Coach for Jira",
+  "tagline": "Turn a stack trace into a grounded Jira investigation and diagnostic handoff.",
+  "category": "Apps for Software Teams",
+  "bonusPrizes": [],
+  "installationUrl": null,
+  "youtubeUrl": null,
+  "devpostSubmissionUrl": null,
+  "builtWith": ["Atlassian Forge", "Jira", "JavaScript", "React", "Vite"],
+  "inspiration": "A stack trace is rarely the whole story. The relevant owner, release, earlier fix, and blocked task are often already in Jira, but the next developer has to reconnect them by hand.",
+  "whatItDoes": "Traceback Coach is a Jira issue panel that reads a selected traceback from a description, a recent comment, or pasted input. It extracts stack evidence, creates a normalized fingerprint, searches visible related work in the same project, and shows why each result matched. It provides one rules-based diagnostic experiment and a checklist, then lets the user review the exact text of a Jira comment before posting a diagnostic handoff.",
+  "technologyRequirement": "The app is implemented on Atlassian Forge using a jira:issuePanel Custom UI resource and a Forge resolver function. The resolver reads the current issue, comments, explicit links, and bounded JQL search results through the Jira REST API as the current user. Confirmed handoffs create a Jira comment on the trusted issue context. Forge hosts the production UI and functions. Live registration and installation still need to be completed before this description is submitted.",
+  "originalWork": "New Forge implementation built during the Codegeist submission period. It extends the creator's earlier standalone Traceback Coach concept into a Jira-native workflow. The earlier Meta API integration and generated catalog are not included. OpenAI Codex assisted development; the app uses deterministic analysis and no external model service.",
+  "testingInstructions": "After installing into a Jira test site, open a work item containing a supported traceback. Open the Traceback Coach panel. Analyze the description or choose a comment/pasted trace. Inspect Related work and its match reasons. Open Handoff, leave uncompleted checklist items unchecked, and preview the diagnostic note. Confirm Post only when the exact preview is acceptable, then verify one new Jira comment. The local synthetic-data preview is separate and cannot create real Jira comments.",
+  "remainingRequiredWork": ["Complete Forge CLI sign-in", "Register and deploy the app", "Install and verify the complete flow in Jira", "Enable production sharing and verify judge installation link", "Record and upload a public YouTube demo under five minutes", "Complete and verify the final Devpost submission"]
+}
