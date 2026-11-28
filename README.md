@@ -57,6 +57,8 @@ Forge requests the classic `read:jira-work` and `write:jira-work` scopes. The im
 
 The local browser workflow has been exercised through analysis, related matches, note preview, and simulated posting. Live Jira integration remains unverified until deployment.
 
+The backend also compiles without errors or warnings using the installed Forge bundler's webpack configuration, and the bundled entry exports a handler function. This account-independent check does not replace Forge registration, manifest validation, or live Jira verification.
+
 ## Limits
 
 - Fingerprints group similar stacks, not proven duplicates. Source filenames and functions can collide across repositories.

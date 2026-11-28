@@ -9,6 +9,7 @@
     "passed": ["Issue context and traceback source render", "Python traceback analysis and source-frame evidence", "Related issue stack-match and text-overlap distinction", "Explicit Jira blocker context", "Unchecked verification checklist", "Exact diagnostic note preview", "Simulated posting completion explicitly states no Jira comment was created"]
   },
   "productionBundleContainsPreviewFixtureMarkers": false,
+  "backendBundle": {"tool": "Forge bundler webpack configuration", "errors": 0, "warnings": 0, "exportedHandlerType": "function", "requiresAccount": false},
   "forgeRegistration": "pending CLI authentication",
   "forgeLint": "blocked until real app registration adds an application ID",
   "forgeDeployment": "not attempted",
