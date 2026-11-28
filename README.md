@@ -2,7 +2,7 @@
 
 An Atlassian Forge issue panel that connects a traceback to Jira context and turns it into one testable diagnostic handoff. Built for Codegeist 2026, Apps for Software Teams.
 
-**Current status:** the local application is built and tested. Forge registration, installation, live Jira verification, a public YouTube demonstration, and the final Devpost submission are pending Atlassian CLI sign-in. The local preview uses clearly marked synthetic Jira data and simulates posting. It is not evidence of a live installation.
+**Current status:** the local application is built and tested, and Forge CLI sign-in is verified. App registration is awaiting consent to create a Developer Space and accept Atlassian's required developer and usage-billing terms. Installation, live Jira verification, a public YouTube demonstration, and the final Devpost submission remain pending. The local preview uses clearly marked synthetic Jira data and simulates posting. It is not evidence of a live installation.
 
 ## What it does
 
