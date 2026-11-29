@@ -61,6 +61,14 @@
     "publicOembedMetadata": "verified without authentication",
     "youtubeChecks": "complete; no issues found"
   },
-  "devpostSubmission": "Draft 1324831: project details saved; preview verified; additional information awaits eligibility declarations and final rules confirmation",
+  "devpostSubmission": {
+    "status": "submitted",
+    "submissionId": 1324831,
+    "url": "https://devpost.com/software/traceback-coach-for-jira",
+    "confirmation": "Project submitted!",
+    "publicPageStatus": "SUBMITTED TO Codegeist 2026: Build with context. Ship with confidence.",
+    "observedAtUtc": "2026-11-29T01:34:24.564058+00:00",
+    "projectMedia": "Public YouTube demo and three actual Jira screenshots"
+  },
   "appId": "d81e6463-f3a8-4f6c-b84d-21388502d282"
 }
