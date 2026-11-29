@@ -2,7 +2,7 @@ Target: public YouTube demo, approximately three minutes, recorded after live Ji
 
 0:00–0:20 — Show the Jira work item, its failing checkout traceback, owner, and target release. Explain the problem: a trace needs connected work context to become an actionable handoff.
 0:20–0:55 — Open the actual installed Traceback Coach panel and analyze the issue description. Show the exception, selected frame, source line, and normalized fingerprint. Explain that a fingerprint is a similarity signal and diagnostics are deterministic rules.
-0:55–1:30 — Open Related work. Show an earlier completed issue with the same fingerprint and its fix version, a weaker overlap, and an explicit blocking issue. Explain why the reasons are visible and why a match does not prove the same cause.
+0:55–1:30 — Open Related work. Show an earlier issue in Done status with the same fingerprint, a second stack match, and a weaker text overlap. State that the production demo issue has no explicit links; link handling was separately verified on PLAT-33512. Explain why a match does not prove the same cause or a verified fix.
 1:30–2:15 — Open Handoff. Keep uncompleted checklist items unchecked. Preview the exact note, including coverage limitations, then explicitly confirm posting to the test issue.
 2:15–2:40 — Show the actual new comment in Jira activity. Show evidence export if useful. Confirm the app created only a comment and did not execute pasted code.
 2:40–3:00 — Briefly explain the Forge issue panel, resolver, asUser Jira API calls, and absence of external model/data services. State the concrete user value without claiming measured productivity improvements.

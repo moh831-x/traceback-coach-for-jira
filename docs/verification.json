@@ -2,21 +2,58 @@
   "date": "2026-11-28",
   "publicRepository": "https://github.com/moh831-x/traceback-coach-for-jira",
   "localBuild": "passed",
-  "automatedTests": {"passed": 12, "failed": 0, "networkCalls": 0},
+  "automatedTests": {
+    "passed": 12,
+    "failed": 0,
+    "networkCalls": 0
+  },
   "browserVerification": {
     "browser": "Safari",
     "url": "http://127.0.0.1:4173/",
     "data": "synthetic local fixtures",
-    "passed": ["Issue context and traceback source render", "Python traceback analysis and source-frame evidence", "Related issue stack-match and text-overlap distinction", "Explicit Jira blocker context", "Unchecked verification checklist", "Exact diagnostic note preview", "Simulated posting completion explicitly states no Jira comment was created"]
+    "passed": [
+      "Issue context and traceback source render",
+      "Python traceback analysis and source-frame evidence",
+      "Related issue stack-match and text-overlap distinction",
+      "Explicit Jira blocker context",
+      "Unchecked verification checklist",
+      "Exact diagnostic note preview",
+      "Simulated posting completion explicitly states no Jira comment was created"
+    ]
   },
   "productionBundleContainsPreviewFixtureMarkers": false,
-  "backendBundle": {"tool": "Forge bundler webpack configuration", "errors": 0, "warnings": 0, "exportedHandlerType": "function", "requiresAccount": false},
-  "forgeRegistration": "Awaiting consent to create a Developer Space and accept required developer/usage-billing terms.",
+  "backendBundle": {
+    "tool": "Forge bundler webpack configuration",
+    "errors": 0,
+    "warnings": 0,
+    "exportedHandlerType": "function",
+    "requiresAccount": false
+  },
+  "forgeRegistration": "Registered in Traceback Coach Developer Space",
   "forgeAuthentication": "Verified successfully by forge whoami for the intended account.",
-  "forgeLint": "blocked until real app registration adds an application ID",
-  "forgeDeployment": "not attempted",
-  "liveJiraVerification": "not performed",
-  "judgeInstallationLink": null,
-  "publicYoutubeDemo": null,
-  "devpostSubmission": "not submitted"
+  "forgeLint": "passed: no issues found",
+  "forgeDeployment": {
+    "environment": "production",
+    "version": "2.0.0",
+    "installed": true,
+    "developmentInstallationRemoved": true
+  },
+  "liveJiraVerification": {
+    "issue": "PLAT-33513",
+    "site": "dedicated synthetic demo site",
+    "passed": [
+      "current issue, owner and release read",
+      "Python stack analysis and fingerprint",
+      "two equal fingerprints distinguished from one text overlap",
+      "exact note preview with unchecked checklist",
+      "one Jira comment created",
+      "comment persisted after reload",
+      "repeat note returned existing comment",
+      "evidence JSON download; separately verified on PLAT-33512"
+    ]
+  },
+  "judgeInstallationLink": "https://developer.atlassian.com/console/install/d81e6463-f3a8-4f6c-b84d-21388502d282?signature=AYABeCTNw%2BDPRzWNE6vekjPagIgAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBg589TSu8pn8tyLS12FpWxwAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDGw2hlADpzq5SlK4YAIBEIA7StYzG%2Bn1xgH7Ue5gP%2BPT21HFBCYqBnkprjR7rw5PFmPndCLAx%2B%2BwK7V0%2FQAaootkvLEL6WpJ0ZCa8OcAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEsUXlcm0bKW4%2BIOcnf%2FkhOAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMWKElfOdgw8h4vQuEAgEQgDsp%2BSsiNqwYsukZkrFWiZ3tMzv57SBCrYm8HBQcBkvebEkJKrtWRn0jET4ujElfJNNaUMedg1af5N%2FXBAAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAVhmmqf851DcE5LPfp2UjiQAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAxwU%2BFwNZLkmZ46g7sCARCAOxAdVUJM71IOHJJWylucj9W4OvKDuQ3AcoE3GSjYoT0FxpOW07qss3KVwhcK7jwC0JtNg7qxpWushXhhAgAAAAAMAAAQAAAAAAAAAAAAAAAAAF4WatzVsVnLPzUam0NYi47%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADI3hTU6jFJfBevOHHERiYKpWuuTTddOBbtK8egn8zzi8rcJQqXFOsByXvfNjD5TCGtWO5SfbUF9NX6xAs7%2F2WU2Xeo%3D&product=jira",
+  "publicYoutubeDemo": "Local 3:22 production demo prepared; upload pending",
+  "devpostSubmission": "Draft 1324831; not submitted",
+  "appId": "d81e6463-f3a8-4f6c-b84d-21388502d282"
 }

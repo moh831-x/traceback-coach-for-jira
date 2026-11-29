@@ -2,7 +2,9 @@
 
 An Atlassian Forge issue panel that connects a traceback to Jira context and turns it into one testable diagnostic handoff. Built for Codegeist 2026, Apps for Software Teams.
 
-**Current status:** the local application is built and tested, and Forge CLI sign-in is verified. App registration is awaiting consent to create a Developer Space and accept Atlassian's required developer and usage-billing terms. Installation, live Jira verification, a public YouTube demonstration, and the final Devpost submission remain pending. The local preview uses clearly marked synthetic Jira data and simulates posting. It is not evidence of a live installation.
+**Current status:** registered on Forge, deployed to production, and installed on a dedicated Jira demo site. The live workflow has been verified through analysis, related matches, exact note preview, comment creation, persistence after reload, and evidence export. Public judge distribution is enabled. A public YouTube demonstration and the final Devpost submission are being prepared. The local preview remains a separate, clearly marked simulation.
+
+[Install the production app](https://developer.atlassian.com/console/install/d81e6463-f3a8-4f6c-b84d-21388502d282?signature=AYABeCTNw%2BDPRzWNE6vekjPagIgAAAADAAdhd3Mta21zAEthcm46YXdzOmttczp1cy13ZXN0LTI6NzA5NTg3ODM1MjQzOmtleS83MDVlZDY3MC1mNTdjLTQxYjUtOWY5Yi1lM2YyZGNjMTQ2ZTcAuAECAQB4CxqLTo9l4lqXuFjNim1xJM%2Bp%2F3TVP9xHS2BrU5DRRucBg589TSu8pn8tyLS12FpWxwAAAH4wfAYJKoZIhvcNAQcGoG8wbQIBADBoBgkqhkiG9w0BBwEwHgYJYIZIAWUDBAEuMBEEDGw2hlADpzq5SlK4YAIBEIA7StYzG%2Bn1xgH7Ue5gP%2BPT21HFBCYqBnkprjR7rw5PFmPndCLAx%2B%2BwK7V0%2FQAaootkvLEL6WpJ0ZCa8OcAB2F3cy1rbXMAS2Fybjphd3M6a21zOmV1LXdlc3QtMTo3MDk1ODc4MzUyNDM6a2V5LzQ2MzBjZTZiLTAwYzMtNGRlMi04NzdiLTYyN2UyMDYwZTVjYwC4AQICAHi9bVMAkme4qVQX1fQHo6ePw3H40A7cGfz7yrmSfBWMXgEsUXlcm0bKW4%2BIOcnf%2FkhOAAAAfjB8BgkqhkiG9w0BBwagbzBtAgEAMGgGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMWKElfOdgw8h4vQuEAgEQgDsp%2BSsiNqwYsukZkrFWiZ3tMzv57SBCrYm8HBQcBkvebEkJKrtWRn0jET4ujElfJNNaUMedg1af5N%2FXBAAHYXdzLWttcwBLYXJuOmF3czprbXM6dXMtZWFzdC0xOjcwOTU4NzgzNTI0MzprZXkvNmMxMjBiYTAtNGNkNS00OTg1LWI4MmUtNDBhMDQ5NTJjYzU3ALgBAgIAeDYASx0XCjkny4iLV6vz%2BKtEGSGT6kdt0QRpkn6D%2FlVEAVhmmqf851DcE5LPfp2UjiQAAAB%2BMHwGCSqGSIb3DQEHBqBvMG0CAQAwaAYJKoZIhvcNAQcBMB4GCWCGSAFlAwQBLjARBAxwU%2BFwNZLkmZ46g7sCARCAOxAdVUJM71IOHJJWylucj9W4OvKDuQ3AcoE3GSjYoT0FxpOW07qss3KVwhcK7jwC0JtNg7qxpWushXhhAgAAAAAMAAAQAAAAAAAAAAAAAAAAAF4WatzVsVnLPzUam0NYi47%2F%2F%2F%2F%2FAAAAAQAAAAAAAAAAAAAAAQAAADI3hTU6jFJfBevOHHERiYKpWuuTTddOBbtK8egn8zzi8rcJQqXFOsByXvfNjD5TCGtWO5SfbUF9NX6xAs7%2F2WU2Xeo%3D&product=jira) · [Judge testing instructions](docs/JUDGE-TESTING.md) · [Privacy](docs/PRIVACY.md)
 
 ## What it does
 
@@ -34,7 +36,7 @@ The project includes Forge CLI 16 and Node.js 24.22.1, which satisfies its suppo
 Create a Forge-scoped Atlassian API token in your account and enter it only at the CLI's hidden prompt:
 
 ```sh
-npm run forge -- login --email hossain6944@gmail.com
+npm run forge -- login --email you@example.com
 ```
 
 For a local helper that also works when Forge detects a non-interactive environment, open `scripts/Forge Login.command` in Finder. It opens a hidden token prompt, passes the credential to the CLI over stdin, and leaves the result visible. The token is never put in command arguments or source files. Forge saves successful credentials in its protected local credential store.
@@ -49,7 +51,7 @@ npm run forge -- deploy
 npm run forge -- install --demo-site
 ```
 
-After live verification, deploy to production and enable distribution in the Atlassian developer console to obtain the judge installation link. `manifest.yml` deliberately has no invented application ID; registration adds the real ID. Do not submit until the production installation link works and the public YouTube demo shows the app functioning in Jira.
+The registered application ID is `d81e6463-f3a8-4f6c-b84d-21388502d282`. Production version 2.0.0 is installed on the dedicated demo site. To deploy your own fork, register it under your own Developer Space before deploying. Public distribution for this app is enabled in the Atlassian developer console.
 
 Forge requests the classic `read:jira-work` and `write:jira-work` scopes. The implemented write endpoint only creates a comment on the issue from Forge's trusted resolver context; caller-provided destination IDs are ignored.
 
@@ -57,7 +59,7 @@ Forge requests the classic `read:jira-work` and `write:jira-work` scopes. The im
 
 `npm test` runs 12 meaningful tests covering supported stacks and chained JVM errors, stable fingerprints, malformed input, redaction, evidence ranking, unchecked checklist items, trusted write destinations, changed-preview rejection, ambiguous writes, duplicate-note detection, and unavailable-search disclosure. Tests use synthetic Jira responses and no network calls.
 
-The local browser workflow has been exercised through analysis, related matches, note preview, and simulated posting. Live Jira integration remains unverified until deployment.
+The live Jira workflow has been exercised in both development and production using synthetic checkout issues. Production issue PLAT-33513 produced fingerprint `TC-13B31F0334C86812`, distinguished two equal stack fingerprints from one weaker text overlap, and saved one diagnostic comment that persisted after reload. Repeating the same reviewed note returned the existing note instead of creating a duplicate. Uncompleted business-code verification items remained unchecked. The development installation was removed after production verification.
 
 The backend also compiles without errors or warnings using the installed Forge bundler's webpack configuration, and the bundled entry exports a handler function. This account-independent check does not replace Forge registration, manifest validation, or live Jira verification.
 
